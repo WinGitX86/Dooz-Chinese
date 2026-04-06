@@ -1,0 +1,76 @@
+<!--
+  ~     Dooz
+  ~     strings.xml Created by Yamin Siahmargooei at 2022/3/31
+  ~     This file is part of Dooz.
+  ~     Copyright (C) 2022  Yamin Siahmargooei
+  ~
+  ~     Dooz is free software: you can redistribute it and/or modify
+  ~     it under the terms of the GNU General Public License as published by
+  ~     the Free Software Foundation, either version 3 of the License, or
+  ~     (at your option) any later version.
+  ~
+  ~     Dooz is distributed in the hope that it will be useful,
+  ~     but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~     GNU General Public License for more details.
+  ~
+  ~     You should have received a copy of the GNU General Public License
+  ~     along with Dooz.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<resources>
+    <string name="app_name">Dooz</string>
+    <string name="play_with_computer">Player v Computer</string>
+    <string name="play_with_human">玩家与玩家之间对战</string>
+    <string name="settings">设置</string>
+    <string name="decrease">减少</string>
+    <string name="increase">增加</string>
+    <string name="game_board_size">游戏的棋盘大小</string>
+    <string name="player_names">玩家名称</string>
+    <string name="save">保存</string>
+    <string name="new_game">新游戏</string>
+    <string name="player_turn">玩家回合</string>
+    <string name="game_is_drew">死棋</string>
+    <string name="first_player_name">第一位玩家的名字</string>
+    <string name="enter_name">输入一个名字</string>
+    <string name="second_player_name">第二个玩家的名字</string>
+    <string name="player_shapes">玩家标记</string>
+    <string name="player_shapes_equal">玩家标记不允许相同</string>
+    <string name="player_names_equal_or_empty">玩家名字不能空着或相同</string>
+    <string name="second_player_shape">第二位玩家的标记</string>
+    <string name="first_player_shape">第一位玩家的标记</string>
+    <string name="x_is_winner">%s 是赢家</string>
+    <string name="game_info">未分胜负</string>
+    <string name="computer">计算机</string>
+    <string name="ai_difficulty_var">难度范围: %s</string>
+    <string name="ai_difficulty">难度范围</string>
+    <string name="undefined">未知</string>
+    <string name="game_result">游戏结果:</string>
+    <string name="theme">主题</string>
+    <string name="game_general_settings">游戏全局设定</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">亮</string>
+    <string name="theme_dark">暗</string>
+    <string name="dice_rolling_start">从掷骰子开始</string>
+    <string name="human_first_start">由人类玩家开始</string>
+    <string name="game">游戏</string>
+    <string name="players">玩家</string>
+    <string name="general">设置</string>
+    <string name="effects">影响</string>
+    <string name="dynamic_theme_notice">在Android系统版本12+，你的应用主题颜色是基于主屏幕的</string>
+    <string name="sound_effects">声音</string>
+    <string name="haptic_feedback">振动</string>
+    <string name="undo">撤销</string>
+    <string name="data_saved">数据保存</string>
+    <string name="first_player_default_name">第一位玩家</string>
+    <string name="second_player_default_name">第二位玩家</string>
+    <string name="about">关于</string>
+    <string name="github_source" translatable="false">https://github.com/yamin8000/Dooz</string>
+    <string name="license_link" translatable="false">https://raw.githubusercontent.com/yamin8000/Dooz/master/LICENSE</string>
+    <string name="gplv3_image_description">GPLv3 License Image</string>
+    <string name="license_header">This is a free application under GNU license, see more:</string>
+    <string name="easy">简单</string>
+    <string name="medium">正常</string>
+    <string name="hard">难</string>
+    <string name="developer_uri" translatable="false">https://yamins.ir</string>
+</resources>
